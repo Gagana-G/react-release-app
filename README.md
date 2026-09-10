@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Release Readiness Dashboard
 
 A mobile-responsive "Release readiness" dashboard, rebuilt in React with Tailwind CSS.
@@ -75,3 +76,6 @@ change.
 
 Any modern evergreen browser (Chrome, Edge, Firefox, Safari). No Internet
 Explorer support.
+=======
+# react-release-app
+>>>>>>> 4370d7ddc8b4fa4ff5d1ccb713d912776d77661a
